@@ -1,9 +1,9 @@
 # malak-teszt – Malák Tech laptop-tesztprogram
 
 <p align="center">
-  <a href="https://github.com/Malak-Kft/malak-teszt/releases/latest/download/malak-teszt_es-bench.exe"><img src="https://img.shields.io/badge/LET%C3%96LT%C3%89S-Windows%20(.exe)-2ea44f?style=for-the-badge&logo=windows&logoColor=white" alt="Letöltés – Windows (.exe)" height="64"></a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/Malak-Kft/malak-teszt/releases/latest/download/malak-teszt-mac.command"><img src="https://img.shields.io/badge/LET%C3%96LT%C3%89S-Mac-555555?style=for-the-badge&logo=apple&logoColor=white" alt="Letöltés – Mac" height="64"></a>
+  <a href="https://github.com/Malak-Kft/malak-teszt/releases/latest/download/malak-teszt_es-bench.exe"><img src=".github/gomb-windows.svg" alt="Letöltés – Windows (.exe)" width="460"></a>
+  <br>
+  <a href="https://github.com/Malak-Kft/malak-teszt/releases/latest/download/malak-teszt-mac.command"><img src=".github/gomb-mac.svg" alt="Letöltés – Mac" width="460"></a>
 </p>
 
 <p align="center">
