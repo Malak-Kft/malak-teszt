@@ -1,4 +1,26 @@
-# malak-teszt
+# malak-teszt – Malák Tech laptop-tesztprogram
+
+<p align="center">
+  <a href="https://github.com/Malak-Kft/malak-teszt/releases/latest/download/malak-teszt_es-bench.exe"><img src="https://img.shields.io/badge/LET%C3%96LT%C3%89S-Windows%20(.exe)-2ea44f?style=for-the-badge&logo=windows&logoColor=white" alt="Letöltés – Windows (.exe)" height="64"></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/Malak-Kft/malak-teszt/releases/latest/download/malak-teszt-mac.command"><img src="https://img.shields.io/badge/LET%C3%96LT%C3%89S-Mac-555555?style=for-the-badge&logo=apple&logoColor=white" alt="Letöltés – Mac" height="64"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Malak-Kft/malak-teszt/releases/latest/download/malak-teszt.bat">B terv: .bat, ha az .exe nem indul</a>
+  ·
+  <a href="https://github.com/Malak-Kft/malak-teszt/releases/latest">Összes fájl + ZIP + SHA-256</a>
+  ·
+  <a href="https://malaktech.hu/teszt/">Vissza a tesztoldalra</a>
+</p>
+
+> **Ha a Windows figyelmeztet (SmartScreen):** kattints a *További információ*, majd a *Futtatás* gombra. A program rendszergazdai jogot kér (akku, BitLocker, SMART, BIOS-jelszó), de nélküle is lefut.
+>
+> **B terv:** ha a vírusirtó vagy egy céges beállítás nem engedi elindítani az .exe-t, a `malak-teszt.bat` ugyanezt az adatgyűjtést végzi el egy belenézhető parancsfájlban (rövidebb benchmarkkal).
+>
+> **Mac:** letöltés után Terminálban: `bash ~/Downloads/malak-teszt-mac.command`
+
+---
 
 A [malaktech.hu/teszt](https://malaktech.hu/teszt) oldal Windows-os segedprogramja (`malak-teszt_es-bench.exe`):
 gepadat-gyujtes + CPU / RAM / memoriateszt / GPU (OpenGL) / SSD benchmark, hosszu stabilitasteszt asztali gephez,
@@ -6,15 +28,6 @@ Cinebench R15 es FurMark inditasa (ha telepitve vannak), az eredmeny feltoltese 
 
 A [Malak Kft.](https://malaktech.hu) felujitott laptopokat arul; ezzel a programmal teszteljuk a gepeket eladas elott,
 es a vevok is lefuttathatjak a sajat gepukon.
-
-## Letoltes
-A legfrissebb valtozat: [Releases](../../releases/latest).
-
-- **Windows:** `malak-teszt_es-bench.exe` (vagy a `.zip`: exe + leiras + SHA-256). Nem kell telepiteni: duplaklikk, majd a Windows kerdesere (UAC) Igen.
-- **Windows, B terv:** `malak-teszt.bat` - ugyanaz az adatgyujtes egy belenezheto parancsfajlban, ha az .exe nem indul (rovidebb benchmark).
-- **Mac:** `malak-teszt-mac.command` - letoltes utan Terminalban: `bash ~/Downloads/malak-teszt-mac.command` (a bongeszobol letoltott fajl dupla kattintasra nem futtathato, mert a letoltes nem tartja meg a futtatasi jogot).
-
-Mindharom maga general egy bongeszo-kodot, megnyitja vele a malaktech.hu/teszt oldalt, es oda kuldi az eredmenyt.
 
 ## Mit csinal a program
 - **Kiolvassa:** gep tipusa, szeriaszama, CPU / RAM / GPU / SSD (SMART, kopas), akkumulator (battery report),
